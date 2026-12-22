@@ -17,6 +17,7 @@ The current release is 0.1.4.
 - [FAQ](FAQ): when the skill loads, why five seeds still says p = 0.0625, what `no-git` means.
 - [Versions](Versions): what changed in each release.
 - [Development](Development): tests, the leak test, the eval cases.
+- [Command list](Command-List): every command of `mw.py` 0.1.11 with its options, from the tool's own help.
 
 ## What it is not for
 

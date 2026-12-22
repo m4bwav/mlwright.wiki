@@ -1,1 +1,1 @@
-This wiki describes mlwright 0.1.4 and was last updated on 2026-12-14. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/mlwright/issues). Releases: [GitHub](https://github.com/m4bwav/mlwright/releases).
+This wiki describes mlwright 0.1.4 and was last updated on 2026-12-14. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/mlwright/issues). Releases: [GitHub](https://github.com/m4bwav/mlwright/releases). The [command list](Command-List) is from 0.1.11.

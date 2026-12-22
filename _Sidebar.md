@@ -14,6 +14,7 @@ The releases
 Contributing
 
 - [Development](Development)
+- [Command list](Command-List)
 
 Elsewhere
 
