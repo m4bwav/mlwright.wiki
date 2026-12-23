@@ -1,6 +1,6 @@
 <!-- wikiwright commands: written from the tool's own help. Run the command again instead of editing. -->
 
-Every command of `mw.py` 0.1.11, printed from the tool's own help.
+Every command of `mw.py` 0.1.12, printed from the tool's own help.
 
 | command | what it does |
 |---|---|
@@ -82,6 +82,10 @@ usage: mw.py manifest [-h] {write,verify,diff} ...
 
 positional arguments:
   {write,verify,diff}
+    write              record one run: command, config and data hashes, seed, metrics, commit
+    verify             hash config and data again and compare the commit; exit 1 when something
+                       moved
+    diff               what differs between two runs
 
 options:
   -h, --help           show this help message and exit
@@ -220,6 +224,8 @@ options:
 
 ## manifest write
 
+Record one run: command, config and data hashes, seed, metrics, commit
+
 <details><summary>Usage and options</summary>
 
 ```text
@@ -250,6 +256,8 @@ options:
 
 ## manifest verify
 
+Hash config and data again and compare the commit; exit 1 when something moved
+
 <details><summary>Usage and options</summary>
 
 ```text
@@ -267,6 +275,8 @@ options:
 </details>
 
 ## manifest diff
+
+What differs between two runs
 
 <details><summary>Usage and options</summary>
 
